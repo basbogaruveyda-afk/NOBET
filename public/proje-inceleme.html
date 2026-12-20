@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NÖBET • Aerothon | Proje incelemesi ve deney sonuçları</title>
+<meta name="description" content="Orman yangınlarını erken tespit etmek için İHA görevlerini risk ve gözetim borcuna göre planlayan NÖBET’in 81 ildeki örnek sahalarını ve karşılaştırmalı deneyini inceleyin.">
+<link rel="canonical" href="https://nobet-aerothon-turkiye.genuinefir4.chatgpt.site/proje-inceleme.html">
+<link rel="icon" href="/logo.svg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://nobet-aerothon-turkiye.genuinefir4.chatgpt.site/proje-inceleme.html">
+<meta property="og:title" content="NÖBET • Aerothon | Proje incelemesi ve deney sonuçları">
+<meta property="og:description" content="Daha çok İHA değil, daha akıllı nöbet. Sabit rotalar ile dinamik gözetimi aynı koşullarda karşılaştıran Aerothon prototipi.">
+<meta property="og:image" content="https://nobet-aerothon-turkiye.genuinefir4.chatgpt.site/screenshots/sonuclar.png">
+<meta property="og:image:alt" content="Türkiye genelindeki örnek sahaların yöntem karşılaştırması">
+<link rel="stylesheet" href="/inceleme.css">
+</head>
+<body><main class="review">
+<header><img src="/logo.svg" alt="" width="62" height="62"><p>Aerothon · Yapay Zekâ + Sürdürülebilir Havacılık</p>
+<h1>NÖBET</h1>
+<p>Daha çok İHA değil, daha akıllı nöbet.</p>
+<p>Akıllı İHA Gözetimi ve Görev Planlama · Karar Destek Prototipi</p>
+<p>Rüveyda Başboğa ve Hiranur Doğan</p></header><nav><a href="/">Simülasyona dön</a> · <a href="/nobet-inceleme.md">Teknik inceleme (Markdown)</a></nav>
+<section><h2>Bir sonraki uçuş nereye yapılmalı?</h2>
+<p>Geniş ormanlık alanlarda sınırlı sayıda İHA aynı rotayı tekrar ettiğinde riskli bölgeler uzun süre gözden kaçabilir. NÖBET, çevresel risk ve son gözetim zamanını birlikte değerlendirerek bir sonraki hedefi seçer. Amaç erken tespittir. Sistem yangın söndürmez.</p></section>
+<section><h2>Gözetim borcu ve görev planlama</h2>
+<p>Bir hücre gözlenmedikçe borç artar. Atama yapılması borcu silmez. İHA’nın 620 metrelik sensör alanı hücre merkezini gördüğünde borç sıfırlanır.</p>
+<p><b>Öncelik = 0,60 × risk + 0,30 × borç + 0,10 × yakınlık</b></p>
+<p>Üç bileşen de 0–100 ölçeğindedir. Gidiş ve dönüşten sonra en az %12 batarya kalmalıdır. 60 dakikayı dolduran uygun hedeflerde en uzun bekleyen önce seçilir. Bu eşik ve katsayılar deneysel varsayımlardır.</p></section>
+<section><h2>Simülasyon ve karşılaştırmalı deney</h2>
+<p>81 ilin her birinde 16 × 9 km’lik tek örnek saha bulunur. İki yöntem aynı hava, batarya, filo ve yangın başlangıçlarını paylaşır. Geleneksel filo sabit sıra izler. NÖBET her yeni atamada öncelikleri hesaplar. Planlayıcı yangınların konumunu bilmez. Sensör yangın diskine değince tespit kaydedilir.</p></section>
+<section><h2>Sürdürülebilir havacılık</h2>
+<p>Hedef tekrarlı uçuşu ve enerji tüketimini azaltırken gözetim kapsamını artırmaktır. Mesafe, tüketilen enerji, birim enerji başına gözetlenen alan ve tespit gecikmesi birlikte değerlendirilir.</p></section>
+<section><h2>Modelin sınırları</h2>
+<p>Risk puanı görecelidir ve yangın olasılığı olarak yorumlanamaz. Açıklanabilir ağırlıklı model kullanılır. Arazi yüksekliği ve hava modeli verileriyle birlikte sentetik bitki örtüsü, kuruluk ve yangın kayıtları kullanılır. Sonuçlar gerçek saha performansı veya bütün Türkiye için yangın tahmini değildir. Gerçek kayıtlarla makine öğrenmesi modeli eğitmek ilerideki bir hedeftir.</p></section>
+<section><h2>Risk nasıl hesaplanır?</h2><p>Sıcaklık, nem eksikliği, rüzgâr hızı, yön ve yamaç uyumu, yağış eksikliği, örtü yoğunluğu, kuruluk ve geçmiş yangın endeksi sırasıyla en çok 20, 16, 12, 4, 8, 10, 22 ve 8 puan sağlar. Risk 30 simülasyon saniyesinde bir güncellenir. Deney iki saniyelik adımlarla yürür.</p></section>
+<section><h2>81 saha · Karşılaştırmalı deney</h2><p>81 örnek saha · 30 tohum · 4 saat · Her koşuda 243 İHA ve 972 yangın. Değerler 30 ulusal toplamın veya oranın ortalaması ± örnek standart sapmasıdır.</p><table><caption>Riskten bağımsız konum</caption><thead><tr><th>Yöntem</th><th>Tüm olaylar (dk)</th><th>Tespit (%)</th><th>Şarj sayısı</th></tr></thead><tbody><tr><th>Sabit rota</th><td>48,15 ± 1,24</td><td>75,03 ± 0,81</td><td>729,00 ± 0,00</td></tr><tr><th>Yalnız risk</th><td>48,46 ± 1,43</td><td>73,40 ± 1,15</td><td>729,00 ± 0,00</td></tr><tr><th>Yalnız borç</th><td>33,78 ± 0,70</td><td>82,30 ± 0,80</td><td>729,00 ± 0,00</td></tr><tr><th>NÖBET</th><td>34,05 ± 0,71</td><td>81,86 ± 0,84</td><td>729,00 ± 0,00</td></tr></tbody></table><p>NÖBET − sabit rota farkı -14,10 ± 1,51 dk. NÖBET 30/30 koşuda daha kısa süre kaydetti. Dört ana yöntemde en düşük ortalama Yalnız borç yönteminde.</p><table><caption>Risk ağırlıklı konum</caption><thead><tr><th>Yöntem</th><th>Tüm olaylar (dk)</th><th>Tespit (%)</th><th>Şarj sayısı</th></tr></thead><tbody><tr><th>Sabit rota</th><td>45,22 ± 1,31</td><td>77,51 ± 1,13</td><td>729,00 ± 0,00</td></tr><tr><th>Yalnız risk</th><td>43,08 ± 1,33</td><td>77,07 ± 1,26</td><td>729,00 ± 0,00</td></tr><tr><th>Yalnız borç</th><td>32,77 ± 0,68</td><td>82,61 ± 0,89</td><td>729,00 ± 0,00</td></tr><tr><th>NÖBET</th><td>32,81 ± 0,74</td><td>82,77 ± 0,98</td><td>729,00 ± 0,00</td></tr></tbody></table><p>NÖBET − sabit rota farkı -12,41 ± 1,39 dk. NÖBET 30/30 koşuda daha kısa süre kaydetti. Dört ana yöntemde en düşük ortalama Yalnız borç yönteminde.</p><p>Tespit ortalaması yalnız bulunan olayları içerir. Zor olayları da bulan bir yöntemin ortalaması uzayabilir. Tüm olaylar ölçüsünde bulunmayan yangınlara başlangıçtan deney sonuna kadar geçen süre yazılır. Düşük süre daha iyidir. NÖBET, sabit rotadan yaklaşık %0,56 fazla enerji tüketti. Deney enerji tasarrufunu göstermedi.</p><p>Aynı risk puanıyla hem yangın yeri seçmek hem de rota planlamak avantaj yaratabilir. Bu yüzden eş olasılıklı konumlarla ikinci bir deney yaptık. Canlı demo risk ağırlıklıdır. İki deneyde de sensör, 620 m ile yangın yarıçapının toplamı kadar mesafede küçük yangınları bile kesin algılar. Bu iyimser varsayım saha verileriyle doğrulanmadı.</p><a href="/deney.csv">420 satırlık deney verisi (CSV)</a></section>
+<section><h2>Uygulama ekranları</h2><p>Türkiye özeti ve deney sonuçları ülke ölçeğindedir. Yerel ekranlar Ankara örnek sahasında işleyişi gösterir. Tam çözünürlük için görseli açın.</p>
+<figure><a href="/screenshots/operasyon.png"><img src="/screenshots/operasyon.png" alt="Türkiye haritası ve 81 sahanın toplam göstergeleri"></a><figcaption>Canlı Operasyon Merkezi</figcaption></figure>
+<figure><a href="/screenshots/canli-iha.png"><img src="/screenshots/canli-iha.png" alt="Çoklu yangın demosunda hareket eden İHA’ların konumları, görüş çemberleri ve uçuş rotaları"></a><figcaption>Canlı İHA simülasyonu</figcaption></figure>
+<figure><a href="/screenshots/risk.png"><img src="/screenshots/risk.png" alt="Hücrelerin göreceli yangın risk puanları ve görev önceliği formülü"></a><figcaption>Yangın risk haritası</figcaption></figure>
+<figure><a href="/screenshots/borc.png"><img src="/screenshots/borc.png" alt="Hücrelerde son kontrolden beri biriken normalize gözetim borcu puanları"></a><figcaption>Gözetim borcu analizi</figcaption></figure>
+<figure><a href="/screenshots/karsilastirma.png"><img src="/screenshots/karsilastirma.png" alt="Aynı sahada solda sabit tarama, sağda dinamik görev paylaşımı ve tespit sayıları"></a><figcaption>Geleneksel sistem ve NÖBET</figcaption></figure>
+<figure><a href="/screenshots/sonuclar.png"><img src="/screenshots/sonuclar.png" alt="81 sahada 30 tohumlu dört saatlik yöntem karşılaştırması"></a><figcaption>Performans ve sürdürülebilirlik</figcaption></figure>
+</section></main></body></html>
